@@ -8,6 +8,13 @@
       "computedHash": "675fa06c75ff768956f7143723409a33588d6203d01091b458c7b604ce008fe2",
       "installMode": "copy"
     },
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "installMode": "copy"
+    },
     "audit-evals": {
       "source": "toy-crane/skills",
       "sourceType": "github",
