@@ -37,7 +37,7 @@ bun dev
 - **단위·컴포넌트**: Vitest + Testing Library. 설정은 `vitest.config.mts`, 매처와 cleanup은 `vitest.setup.ts`에 있습니다. 테스트 파일은 소스 옆에 `*.test.ts(x)`로 둡니다(`app/page.test.tsx`, `lib/utils.test.ts` 참고). `globals`를 켜지 않았으므로 `describe`/`it`/`expect`는 `vitest`에서 import 합니다.
 - **E2E**: Playwright. 설정은 `playwright.config.ts`, 테스트는 `e2e/*.spec.ts`에 둡니다. `webServer`가 `bun run dev`를 자동으로 띄우므로 별도 서버 실행이 필요 없습니다.
 
-E2E를 처음 실행하기 전에 브라우저를 한 번 내려받아야 합니다.
+E2E용 브라우저는 `bun install`이 함께 내려받습니다. `postinstall`의 `scripts/install-playwright-browser.ts`가 설치된 `@playwright/test` 버전에 맞는 Chromium을 받고, 이미 있으면 바로 끝납니다. CI와 Vercel에서는 건너뜁니다. 설치 중 실패했다는 경고가 나오면 직접 받습니다.
 
 ```bash
 bunx playwright install chromium

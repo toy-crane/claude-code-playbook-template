@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "postinstall": "bun scripts/install-playwright-browser.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
