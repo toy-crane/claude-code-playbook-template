@@ -5,204 +5,175 @@
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/add-stack-context/SKILL.md",
-      "computedHash": "675fa06c75ff768956f7143723409a33588d6203d01091b458c7b604ce008fe2",
-      "installMode": "copy"
+      "computedHash": "675fa06c75ff768956f7143723409a33588d6203d01091b458c7b604ce008fe2"
     },
     "agent-browser": {
       "source": "vercel-labs/agent-browser",
       "sourceType": "github",
       "skillPath": "skills/agent-browser/SKILL.md",
-      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
-      "installMode": "copy"
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20"
     },
     "audit-evals": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/audit-evals/SKILL.md",
-      "computedHash": "b97e5c4bdde1de12a28cd11e79cedd00ee6535c56e4d19b9941b80351f1613cc",
-      "installMode": "copy"
+      "computedHash": "b97e5c4bdde1de12a28cd11e79cedd00ee6535c56e4d19b9941b80351f1613cc"
     },
     "babysit-pr": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/babysit-pr/SKILL.md",
-      "computedHash": "416f17590f47217dc5650ed6c592006e7834f048e1b9f1d97f7a5d1f36b04bc4",
-      "installMode": "copy"
+      "computedHash": "416f17590f47217dc5650ed6c592006e7834f048e1b9f1d97f7a5d1f36b04bc4"
     },
     "babysit-specs": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/babysit-specs/SKILL.md",
-      "computedHash": "ca5d0a56a56e09305ae65fdfd84e461276761eb0a1260a3b535df1edc287beab",
-      "installMode": "copy"
+      "computedHash": "ca5d0a56a56e09305ae65fdfd84e461276761eb0a1260a3b535df1edc287beab"
     },
     "build-prototype": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/build-prototype/SKILL.md",
-      "computedHash": "eba16813afffdfd4c99f3316d94f6120dafce1dce3e9603c984866152d3a3230",
-      "installMode": "copy"
+      "computedHash": "eba16813afffdfd4c99f3316d94f6120dafce1dce3e9603c984866152d3a3230"
     },
     "clean-branches": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/clean-branches/SKILL.md",
-      "computedHash": "f69f1870d484c5dd0f77b72d638424dcc2c5757e4b8a71767d8ae97101bfce28",
-      "installMode": "copy"
+      "computedHash": "f69f1870d484c5dd0f77b72d638424dcc2c5757e4b8a71767d8ae97101bfce28"
     },
     "commit": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/commit/SKILL.md",
-      "computedHash": "90438f369c21a0a51e8a3bd6195427fbff4020621081858d6d3393f53478ed41",
-      "installMode": "copy"
+      "computedHash": "90438f369c21a0a51e8a3bd6195427fbff4020621081858d6d3393f53478ed41"
     },
     "define-product": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/define-product/SKILL.md",
-      "computedHash": "887077084e9eb913e2b9053c946044240ca9d4bc5422c97bf947dff5b1a92ad1",
-      "installMode": "copy"
+      "computedHash": "887077084e9eb913e2b9053c946044240ca9d4bc5422c97bf947dff5b1a92ad1"
     },
     "explain-visually": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/explain-visually/SKILL.md",
-      "computedHash": "fe2f070b8f649cfacf2c35df680f79c3829062da1325b4a0de9dac711094802b",
-      "installMode": "copy"
+      "computedHash": "fe2f070b8f649cfacf2c35df680f79c3829062da1325b4a0de9dac711094802b"
     },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
-      "installMode": "copy"
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f"
     },
     "implement": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/implement/SKILL.md",
-      "computedHash": "6c68a2f9af01c7c8b0be89ab3899abbc46ddad2877316608934af10431ebec4a",
-      "installMode": "copy"
+      "computedHash": "6c68a2f9af01c7c8b0be89ab3899abbc46ddad2877316608934af10431ebec4a"
     },
     "llm-evals": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/llm-evals/SKILL.md",
-      "computedHash": "cbbd46bdc5bbb289446f891ed7f5547f39b26c48cb041ce0ec7eb419eb18df29",
-      "installMode": "copy"
+      "computedHash": "cbbd46bdc5bbb289446f891ed7f5547f39b26c48cb041ce0ec7eb419eb18df29"
     },
     "maintain-project-context": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/maintain-project-context/SKILL.md",
-      "computedHash": "fa486e7b777a144224a33552bdb2bd106c6d71bb76fff566fae94db217863366",
-      "installMode": "copy"
+      "computedHash": "fa486e7b777a144224a33552bdb2bd106c6d71bb76fff566fae94db217863366"
     },
     "merge": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/merge/SKILL.md",
-      "computedHash": "34924dcbdea0f6dc3d0fb258e2fe7eddbee378a79b6778836c063e62db2c6e04",
-      "installMode": "copy"
+      "computedHash": "34924dcbdea0f6dc3d0fb258e2fe7eddbee378a79b6778836c063e62db2c6e04"
     },
     "next-dev-loop": {
       "source": "vercel/next.js",
       "sourceType": "github",
       "skillPath": "skills/next-dev-loop/SKILL.md",
-      "computedHash": "abe7b5e77b26f95ab21304b10ce1003a41e4e75b601505d76c8a0294e33a450d",
-      "installMode": "copy"
+      "computedHash": "abe7b5e77b26f95ab21304b10ce1003a41e4e75b601505d76c8a0294e33a450d"
     },
     "pr": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/pr/SKILL.md",
-      "computedHash": "b0754b49d648fe880b0a27023cd48b15dd06f8006a0200ecd53b9226a892a6af",
-      "installMode": "copy"
+      "computedHash": "b0754b49d648fe880b0a27023cd48b15dd06f8006a0200ecd53b9226a892a6af"
     },
     "project-knowledge": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/project-knowledge/SKILL.md",
-      "computedHash": "2e1b9d3508044b8e161f76ccb74a042958c78b41b53a930e70597ce2583fab97",
-      "installMode": "copy"
+      "computedHash": "2e1b9d3508044b8e161f76ccb74a042958c78b41b53a930e70597ce2583fab97"
     },
     "pull": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/pull/SKILL.md",
-      "computedHash": "3ee65050c7e29a2fa5d325a9c122bd636e96f56e08dd57e4eaaacefecdb0a72c",
-      "installMode": "copy"
+      "computedHash": "3ee65050c7e29a2fa5d325a9c122bd636e96f56e08dd57e4eaaacefecdb0a72c"
     },
     "push": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/git/push/SKILL.md",
-      "computedHash": "de66d3f2722bd9c733032b0bc5208cfcf53400e4db4c6056bbfa891f494713e7",
-      "installMode": "copy"
+      "computedHash": "de66d3f2722bd9c733032b0bc5208cfcf53400e4db4c6056bbfa891f494713e7"
     },
     "resolve-follow-ups": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/resolve-follow-ups/SKILL.md",
-      "computedHash": "21ca9a79b39b199d58dcd67d8521b4a9d36439199b9b829b0b4666f0a0079b6a",
-      "installMode": "copy"
+      "computedHash": "21ca9a79b39b199d58dcd67d8521b4a9d36439199b9b829b0b4666f0a0079b6a"
     },
     "review-sessions": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/review-sessions/SKILL.md",
-      "computedHash": "c203ffe97642af1b07bc92e65046e708358fd80ddc9e3e06f95c7bfcf482bcb0",
-      "installMode": "copy"
+      "computedHash": "c203ffe97642af1b07bc92e65046e708358fd80ddc9e3e06f95c7bfcf482bcb0"
     },
     "self-ship": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/self-ship/SKILL.md",
-      "computedHash": "8772f88606e28993042d97f0da45d07f0d25baa29fcc06652a276dcbbab49097",
-      "installMode": "copy"
+      "computedHash": "8772f88606e28993042d97f0da45d07f0d25baa29fcc06652a276dcbbab49097"
     },
     "setup-issue-tracker": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/setup-issue-tracker/SKILL.md",
-      "computedHash": "98695323c49cd44e698892adf2c2758ee57390261b4242ece4e5fa93202afed2",
-      "installMode": "copy"
+      "computedHash": "98695323c49cd44e698892adf2c2758ee57390261b4242ece4e5fa93202afed2"
     },
     "shadcn": {
       "source": "shadcn-ui/ui",
       "sourceType": "github",
       "skillPath": "skills/shadcn/SKILL.md",
-      "computedHash": "388962d16c7a4f13aaeee0d8f128e50a87df8553d42ef7988c39c0e1c74a40e8",
-      "installMode": "copy"
+      "computedHash": "388962d16c7a4f13aaeee0d8f128e50a87df8553d42ef7988c39c0e1c74a40e8"
     },
     "shape-idea": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/shape-idea/SKILL.md",
-      "computedHash": "156a8b4f23b290e12c984784e4e906f79a72ad5826611465ac37ef8354e9d833",
-      "installMode": "copy"
+      "computedHash": "156a8b4f23b290e12c984784e4e906f79a72ad5826611465ac37ef8354e9d833"
     },
     "tdd": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/tdd/SKILL.md",
-      "computedHash": "111594d562e49335de227b9b662bf3358bd9f4f2c95b11a125e060663115898d",
-      "installMode": "copy"
+      "computedHash": "111594d562e49335de227b9b662bf3358bd9f4f2c95b11a125e060663115898d"
     },
     "triage-issues": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/triage-issues/SKILL.md",
-      "computedHash": "e17cdd08b700a4ab9529e535e2e20adc4643303d71e2a4cfa4bf5d07cc0f4851",
-      "installMode": "copy"
+      "computedHash": "e17cdd08b700a4ab9529e535e2e20adc4643303d71e2a4cfa4bf5d07cc0f4851"
     },
     "update-project-skills": {
       "source": "toy-crane/skills",
       "sourceType": "github",
       "skillPath": "skills/workflow/update-project-skills/SKILL.md",
-      "computedHash": "f43fa9cf4d273197f5c84aa33f6a5ce2e991a6aab1893e471919bbbdb3c003e6",
-      "installMode": "copy"
+      "computedHash": "f43fa9cf4d273197f5c84aa33f6a5ce2e991a6aab1893e471919bbbdb3c003e6"
     }
   }
 }
