@@ -16,11 +16,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # 프로젝트 스킬 설치 방식
 
-- 이 프로젝트는 `Copy to all agents` 방식을 사용한다. Codex의 `.agents/skills/<name>`과 Claude Code의 `.claude/skills/<name>`을 symlink 없이 내용이 같은 실제 디렉터리로 유지한다.
-- symlink를 쓰지 않는 이유는 Windows다. Git for Windows는 기본값(`core.symlinks=false`)에서 symlink를 대상 경로 한 줄짜리 텍스트 파일로 checkout하고, 그러면 Claude Code가 `SKILL.md`를 찾지 못해 스킬을 로드하지 않는다. 이 템플릿을 받는 사람의 OS와 Git 설정에 기대지 않는다.
-- 신규 설치와 기존 스킬 갱신 모두 `skills add <원본 소스> --skill <대상 이름들> --agent codex claude-code --copy -y`를 사용한다. 갱신 대상은 `skills-lock.json`의 소스와 설치된 이름으로 한정하고, 원본 경로와 ref가 있으면 보존한다. `skills-lock.json`의 각 항목에는 `installMode: copy`를 유지한다.
-- `skills update`는 복사 방식을 보존하지 않으므로 사용하지 않는다. `update --copy`도 대안으로 사용하지 않는다.
-- 이 정책은 `update-project-skills` 등 스킬 본문이 symlink를 요구하더라도 우선한다. 스킬을 직접 수정할 때도 두 복사본을 함께 반영하고, 완료 시 `find .claude/skills .agents/skills -type l`이 아무것도 출력하지 않는지와 두 복사본의 파일 내용이 같은지 확인한다.
+- `.claude/skills/<name>`과 `.agents/skills/<name>`은 symlink 없이 실제 디렉터리 복사본으로 둔다. Git for Windows는 기본 설정에서 symlink를 경로 한 줄짜리 텍스트 파일로 받아 와서 Claude Code가 스킬을 읽지 못한다.
+- 새로 설치할 때는 `skills add`에 `--copy`를 붙인다. 붙이지 않으면 symlink로 설치된다. `skills-lock.json`에 `installMode: copy`가 남아 있으면 `skills update`와 `skills install`도 복사로 설치한다.
 
 # 브라우저 검증
 
